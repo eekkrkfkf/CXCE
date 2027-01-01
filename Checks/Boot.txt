@@ -1,0 +1,11 @@
+Windows CE Kernel for ARM (Thumb Enabled) Built on Sep 30 2007 at 22:37:06
+INFO:OALLogSetZones: dpCurSettings.ulZoneMask: 0xb
+DCache: 8 sets, 64 ways, 32 line size, 16384 size
+ICache: 8 sets, 64 ways, 32 line size, 16384 size
+OEMInit: soft reset flag not set, forcing clean boot
+Using emulator-specified video parameters: 320x240x16
+OEMGetExtensionDRAM: found 0x00000000 bytes of ram at 0x94000000
+OEMGetExtensionDRAM: returning 0x00000000 bytes of ram at 0x94000000
+INFO: WAVEDEV.DLL: SetI2SClockRate:  Using processor frequency reported by the OAL (50750000).
+Prescaler:2
+INFO: CReg2410Uart::CReg2410Uart using processor frequency reported by the OAL (50750000).

@@ -1,0 +1,45 @@
+verify ERROR File missing or truncated. Copy all files together.
+verify ERROR Missing Data file. Copy the entire CXCE folder.
+verify 
+** Menu and A/B save recovery **
+tap slot=0 sequence=1 fallback=0 bytes=461390 io=59 rtc_reads=6 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=86100 instructions=6306051 page_loads=667 dirty=147
+replay 0 slot=0 sequence=1 fallback=0 bytes=461390 io=1 rtc_reads=0 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=86100 instructions=0 page_loads=19 dirty=147
+tap 188 174 slot=1 sequence=2 fallback=0 bytes=500442 io=61 rtc_reads=0 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=88500 instructions=3903818 page_loads=370 dirty=163
+replay 0 slot=0 sequence=1 fallback=1 bytes=461390 io=1 rtc_reads=0 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=86100 instructions=0 page_loads=19 dirty=147
+replay 0 slot=1 sequence=2 fallback=1 bytes=461390 io=1 rtc_reads=0 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=86100 instructions=0 page_loads=19 dirty=147
+replay 0 slot=0 sequence=1 fallback=1 bytes=461390 io=1 rtc_reads=0 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=86100 instructions=0 page_loads=19 dirty=147
+replay 0 ERROR Save damaged or wrong image. Back up ResumeA/B and move them out of CXCE.
+** Open My Device, create a folder, close Explorer, terminate, reload and reopen **
+double 38 84 slot=0 sequence=1 fallback=0 bytes=643612 io=98 rtc_reads=24 battery_polls=4 status=00/02/19
+pc=80077e18 ticks=101700 instructions=55632163 page_loads=1113 dirty=314
+tap 28 8 slot=1 sequence=2 fallback=0 bytes=654644 io=78 rtc_reads=0 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=104100 instructions=2032397 page_loads=296 dirty=327
+tap 56 50 slot=0 sequence=3 fallback=0 bytes=667598 io=119 rtc_reads=4 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=106500 instructions=8999069 page_loads=432 dirty=331
+tap 286 170 slot=1 sequence=4 fallback=0 bytes=671082 io=126 rtc_reads=6 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=108900 instructions=3652316 page_loads=398 dirty=332
+tap 308 10 slot=0 sequence=5 fallback=0 bytes=654840 io=165 rtc_reads=6 battery_polls=0 status=00/02/19
+pc=80077e18 ticks=111300 instructions=9538711 page_loads=493 dirty=335
+double 38 84 slot=1 sequence=6 fallback=0 bytes=680804 io=139 rtc_reads=14 battery_polls=4 status=00/02/19
+pc=80077e18 ticks=129300 instructions=45787836 page_loads=705 dirty=335
+** Battery, USB insertion and removal. Clock changes from 20:43 to 20:44 to 20:59 **
+replay 2000 slot=-1 sequence=0 fallback=0 bytes=0 io=30 rtc_reads=8 battery_polls=1 status=00/ff/ff
+pc=80077e18 ticks=85700 instructions=3009822 page_loads=363 dirty=99
+replay 1700 slot=0 sequence=1 fallback=0 bytes=345322 io=30 rtc_reads=8 battery_polls=1 status=00/01/4b
+pc=80077e18 ticks=85400 instructions=2923122 page_loads=363 dirty=99
+replay 6300 slot=1 sequence=2 fallback=0 bytes=346408 io=29 rtc_reads=2 battery_polls=1 status=01/01/4b
+pc=80077e18 ticks=91700 instructions=3270757 page_loads=227 dirty=99
+replay 24500 slot=0 sequence=3 fallback=0 bytes=349026 io=28 rtc_reads=4 battery_polls=5 status=01/01/4b
+pc=80077e18 ticks=116200 instructions=7364002 page_loads=181 dirty=100
+replay 32000 slot=1 sequence=4 fallback=0 bytes=350642 io=35 rtc_reads=4 battery_polls=6 status=00/02/32
+pc=80077e18 ticks=148200 instructions=9938622 page_loads=244 dirty=101
+** Damaged base image **
+verify ERROR Bad page encoding
+verify ERROR State.tns checksum error
+PASS

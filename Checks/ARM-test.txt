@@ -1,0 +1,58 @@
+==== arm2/t.log
+PC=00201000 LR=0010e234 peak 6896744 live 0
+verified 461872 bytes, frames 91 polls 314
+arm-start.raw 87051e6ef263d0d43145a864d7a70ae5b05da49c90e29b5e5b457e60dadb23f9
+PASS: ARM framebuffer matches Linux host
+==== arm2/t--resume.log
+ARM save reopened with identical framebuffer
+PC=00201000 LR=0010e234 peak 1285224 live 0
+verified 461872 bytes, frames 1 polls 1
+==== arm2/t--manual.log
+PC=00201000 LR=0010e234 peak 6896744 live 0
+verified 461872 bytes, frames 93 polls 315
+arm-start.raw 87051e6ef263d0d43145a864d7a70ae5b05da49c90e29b5e5b457e60dadb23f9
+PASS: ARM framebuffer matches Linux host
+==== arm2/t--touch.log
+Simulated touchpad reached Start at (22,227)
+PC=00201000 LR=0010e234 peak 6896744 live 0
+verified 461876 bytes, frames 94 polls 314
+arm-start.raw 87051e6ef263d0d43145a864d7a70ae5b05da49c90e29b5e5b457e60dadb23f9
+PASS: ARM framebuffer matches Linux host
+==== arm2/t--clock.log
+PC=00201000 LR=0010e234 peak 6896744 live 0
+PASS: manual RTC calibration
+verified 461872 bytes, frames 109 polls 314
+arm-start.raw 87051e6ef263d0d43145a864d7a70ae5b05da49c90e29b5e5b457e60dadb23f9
+PASS: ARM framebuffer matches Linux host
+==== arm3/power.log
+ticks 85401 guest AC / flags / percent 000219
+poll 400 ticks 89053 frames 49
+ticks 91709 guest AC / flags / percent 010219
+poll 800 ticks 95337 frames 57
+ticks 97913 guest AC / flags / percent 000219
+PC=00201000 LR=0010e234 peak 4430952 live 0
+verified 343246 bytes, frames 58 polls 961
+PASS: CX II MMIO -> ARM Zehn -> CE driver -> battery / USB / battery
+==== arm1/explore.log
+poll 400 ticks 85801 frames 149
+poll 800 ticks 87801 frames 209
+poll 1200 ticks 89801 frames 286
+poll 1600 ticks 91801 frames 308
+poll 2000 ticks 93801 frames 453
+poll 2400 ticks 99904 frames 472
+PC=00201000 LR=0010e234 peak 10607720 live 0
+verified 640932 bytes, frames 473 polls 2513
+arm-explorer.raw 0e9cda05b53da60b98fc4fb83c5d66c446db6dce8ec7295e8316aca08fc2c906
+PASS: ARM framebuffer matches Linux host
+==== arm2/t--missing.log
+PC=00201000 LR=0010e070 peak 0 live 0
+--missing PASS Missing Data file. Copy the entire CXCE folder.
+==== arm2/t--short.log
+PC=00201000 LR=0010e070 peak 0 live 0
+--short PASS File missing or truncated. Copy all files together.
+==== arm2/t--low-memory.log
+PC=00201000 LR=0010e070 peak 81000 live 0
+--low-memory PASS Not enough cache RAM
+==== arm2/t--write-fail.log
+PC=00201000 LR=0010e234 peak 81000 live 0
+PASS: failed write, returned to CE, explicit Ctrl Esc

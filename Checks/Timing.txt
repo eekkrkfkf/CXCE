@@ -1,0 +1,22 @@
+('tap',)
+slot=-1 sequence=0 fallback=0 bytes=0 io=667 rtc_reads=6 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=86100 instructions=6306051 page_loads=667 dirty=147
+slot=-1 sequence=0 fallback=0 bytes=0 io=667 rtc_reads=6 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=86100 instructions=6306051 page_loads=667 dirty=147
+slot=-1 sequence=0 fallback=0 bytes=0 io=59 rtc_reads=6 battery_polls=1 status=00/02/19
+pc=80077e18 ticks=86100 instructions=6306051 page_loads=667 dirty=147
+reference, zlib 0.1598
+optimized, zlib 0.1169
+optimized, ordered 0.0907
+digest 87051e6ef263d0d43145a864d7a70ae5b05da49c90e29b5e5b457e60dadb23f9
+('double', '38', '84')
+slot=-1 sequence=0 fallback=0 bytes=0 io=1113 rtc_reads=24 battery_polls=4 status=00/02/19
+pc=80077e18 ticks=101700 instructions=55632163 page_loads=1113 dirty=314
+slot=-1 sequence=0 fallback=0 bytes=0 io=1113 rtc_reads=24 battery_polls=4 status=00/02/19
+pc=80077e18 ticks=101700 instructions=55632163 page_loads=1113 dirty=314
+slot=-1 sequence=0 fallback=0 bytes=0 io=98 rtc_reads=24 battery_polls=4 status=00/02/19
+pc=80077e18 ticks=101700 instructions=55632163 page_loads=1113 dirty=314
+reference, zlib 1.1667
+optimized, zlib 0.7216
+optimized, ordered 0.6926
+digest 0e9cda05b53da60b98fc4fb83c5d66c446db6dce8ec7295e8316aca08fc2c906
