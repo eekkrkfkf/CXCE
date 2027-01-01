@@ -1,0 +1,12 @@
+CXCE02/
+*.tns
+!CXCE/WinCE.tns
+*.bin
+*.ram
+*.raw
+*.rgb565
+__pycache__/
+Source/vm
+Source/zlib-1.3.1/
+Source/cold/
+Source/work/
